@@ -14,6 +14,7 @@ BCA First Year LeetCode Practice-C Programming Solutions
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0125-valid-palindrome) |
 | [0412-fizz-buzz](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
@@ -63,5 +64,6 @@ BCA First Year LeetCode Practice-C Programming Solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
