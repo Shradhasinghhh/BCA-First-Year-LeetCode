@@ -18,6 +18,7 @@ BCA First Year LeetCode Practice-C Programming Solutions
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0412-fizz-buzz) |
+| [1929-concatenation-of-array](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/1929-concatenation-of-array) |
 ## Array
 |  |
 | ------- |
@@ -25,6 +26,7 @@ BCA First Year LeetCode Practice-C Programming Solutions
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/1672-richest-customer-wealth) |
+| [1929-concatenation-of-array](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/1929-concatenation-of-array) |
 ## Prefix Sum
 |  |
 | ------- |
