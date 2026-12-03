@@ -28,6 +28,7 @@ BCA First Year LeetCode Practice-C Programming Solutions
 | [0015-3sum](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -39,6 +40,7 @@ BCA First Year LeetCode Practice-C Programming Solutions
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/0238-product-of-array-except-self) |
 | [1480-running-sum-of-1d-array](https://github.com/Shradhasinghhh/BCA-First-Year-LeetCode/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
 |  |
