@@ -7,6 +7,7 @@ int* productExceptSelf(int* nums, int numsSize, int* returnSize) {
         return NULL;
     }
 
+   
     answer[0] = 1;
     for (int i = 1; i < numsSize; i++) {
         answer[i] = answer[i - 1] * nums[i - 1];
